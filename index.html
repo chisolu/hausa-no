@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Hausa numbers app, from one to  100</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <div class="container">
+            <div class="display">
+            <p id="output">Num</p>
+           </div>        
+            <div class="igbo-numbers">
+                 <h5>HisolTech</h5>
+               <h3>hausa numbers app, from <br> one to  100, 200-900 and above</h3>
+                 <input type="text" id="search" placeholder="search" onkeyup="functionList()" title="name">
+                <ul id="todo">   
+                    <li class="ber" id="number" onclick="numFunction('0')">sifili</li>
+                    <li class="ber" id="number" onclick="numFunction('1')">daya</li>
+                    <li class="ber" id="number" onclick="numFunction('2')">biyu</li>
+                    <li class="ber" id="number" onclick="numFunction('3')">uku</li>
+                    <li class="ber" id="number" onclick="numFunction('4')">hudu</li>
+                    <li class="ber" id="number" onclick="numFunction('5')">biyar</li>
+                    <li class="ber" id="number" onclick="numFunction('6')">shida</li>
+                    <li class="ber" id="number" onclick="numFunction('7')">bakwai</li>
+                    <li class="ber" id="number" onclick="numFunction('8')">takwas</li>
+                    <li class="ber" id="number" onclick="numFunction('9')">tara</li>
+                    <li class="ber" id="number" onclick="numFunction('10')">goma</li>
+                    <li class="ber" id="number" onclick="numFunction('11')">goma sha daya</li>
+                    <li class="ber" id="number" onclick="numFunction('12')">goma sha biyu</li>
+                    <li class="ber" id="number" onclick="numFunction('13')">goma sha uku</li>
+                    <li class="ber" id="number" onclick="numFunction('14')">goma sha hudu</li>
+                    <li class="ber" id="number" onclick="numFunction('15')">goma sha biyar</li>
+                    <li class="ber" id="number" onclick="numFunction('16')">goma sha shida</li>
+                    <li class="ber" id="number" onclick="numFunction('17')">goma sha bakwai</li>
+                    <li class="ber" id="number" onclick="numFunction('18')">goma sha takwas</li>
+                    <li class="ber" id="number" onclick="numFunction('19')">goma sha tara</li>
+                    <li  class="ber" id="number" onclick="numFunction('20')">ashirin</li>
+                    <li class="ber" id="number" onclick="numFunction('21')">ashirin da daya</li>
+                    <li class="ber" id="number" onclick="numFunction('22')">ashirin da biyu</li>
+                    <li class="ber" id="number" onclick="numFunction('23')">ashirin da uku</li>
+                    <li class="ber" id="number" onclick="numFunction('24')">ashirin da hudu</li>
+                    <li class="ber" id="number" onclick="numFunction('25')">ashirin da biyar</li>
+                    <li class="ber" id="number" onclick="numFunction('26')">ashirin da shida</li>
+                    <li class="ber" id="number" onclick="numFunction('27')">ashirin da bakwai</li>
+                    <li class="ber" id="number" onclick="numFunction('28')">ashirin da takwas</li>
+                    <li class="ber" id="number" onclick="numFunction('29')">ashirin da tara</li>
+                    <li class="ber" id="number" onclick="numFunction('30')">talatin</li>
+                    <li class="ber" id="number" onclick="numFunction('31')">talatin da daya</li>
+                    <li class="ber" id="number" onclick="numFunction('32')">talatin da biyu</li>
+                    <li class="ber" id="number" onclick="numFunction('33')">talatin da uku</li>
+                    <li class="ber" id="number" onclick="numFunction('34')">talatin da hudu</li>
+                    <li class="ber" id="number" onclick="numFunction('35')">talatin da biyar</li>
+                    <li class="ber" id="number" onclick="numFunction('36')">talatin da shida</li>
+                    <li class="ber" id="number" onclick="numFunction('37')">talatin da bakwai</li>
+                    <li class="ber" id="number" onclick="numFunction('38')">talatin da takwas</li>
+                    <li class="ber" id="number" onclick="numFunction('39')">talatin da tara</li>
+                    <li class="ber" id="number" onclick="numFunction('40')">arbain</li>
+                    <li class="ber" id="number" onclick="numFunction('41')">arbain da daya</li>
+                    <li class="ber" id="number" onclick="numFunction('42')">arbain da biyu</li>
+                    <li class="ber" id="number" onclick="numFunction('43')">arbain da uku</li>
+                    <li class="ber" id="number" onclick="numFunction('44')">arbain da hudu</li>
+                    <li class="ber" id="number" onclick="numFunction('45')">arbain da biyar </li>
+                    <li class="ber" id="number" onclick="numFunction('46')">arbain da shida</li>
+                    <li class="ber" id="number" onclick="numFunction('47')">arbain da bakwai</li>
+                    <li class="ber" id="number" onclick="numFunction('48')">arbain da takwas</li>
+                    <li class="ber" id="number" onclick="numFunction('49')">arbain da tara</li>
+                    <li class="ber" id="number" onclick="numFunction('50')">hamsin</li>
+                    <li class="ber" id="number" onclick="numFunction('51')">hamsin da daya</li>
+                    <li class="ber" id="number" onclick="numFunction('52')">hamsin da biyu</li>
+                    <li class="ber" id="number" onclick="numFunction('53')">hamsin da uku</li>
+                    <li class="ber" id="number" onclick="numFunction('54')">hamsin da hudu</li>
+                    <li class="ber" id="number" onclick="numFunction('55')">hamsin da biyar</li>
+                    <li class="ber" id="number" onclick="numFunction('56')">hamsin da shida</li>
+                    <li class="ber" id="number" onclick="numFunction('57')">hamsin da bakwai</li>
+                    <li class="ber" id="number" onclick="numFunction('58')">hamsin da takwas</li>
+                    <li class="ber" id="number" onclick="numFunction('59')">hamsin da tara</li>
+                    <li class="ber" id="number" onclick="numFunction('60')">sittin</li>
+                    <li class="ber" id="number" onclick="numFunction('61')">sittin da daya</li>
+                    <li class="ber" id="number" onclick="numFunction('62')">sittin da biyu</li>
+                    <li class="ber" id="number" onclick="numFunction('63')">sittin da uku</li>
+                    <li class="ber" id="number" onclick="numFunction('64')">sittin da hudu</li>
+                    <li class="ber" id="number" onclick="numFunction('65')">sittin da biyar</li>
+                    <li class="ber" id="number" onclick="numFunction('66')">sittin da shida</li>
+                    <li class="ber" id="number" onclick="numFunction('67')">sittin da bakwai</li>
+                    <li class="ber" id="number" onclick="numFunction('68')">sittin da takwas</li>
+                    <li class="ber" id="number" onclick="numFunction('69')">sittin da tara</li>
+                    <li class="ber" id="number" onclick="numFunction('70')">saba'in</li>
+                    <li class="ber" id="number" onclick="numFunction('71')">saba'in da daya</li>
+                    <li class="ber" id="number" onclick="numFunction('72')">saba'in da biyu</li>
+                    <li class="ber" id="number" onclick="numFunction('73')">saba'in da uku</li>
+                    <li class="ber" id="number" onclick="numFunction('74')">saba'in da hudu</li>
+                    <li class="ber" id="number" onclick="numFunction('75')">saba'in da biyar</li>
+                    <li class="ber" id="number" onclick="numFunction('76')">saba'in da shida</li>
+                    <li class="ber" id="number" onclick="numFunction('77')">saba'in da bakwai</li>
+                    <li class="ber" id="number" onclick="numFunction('78')">saba'in da takwas</li>
+                    <li class="ber" id="number" onclick="numFunction('79')">saba'in da tara</li>
+                    <li class="ber" id="number" onclick="numFunction('80')">tamanin</li>
+                    <li class="ber" id="number" onclick="numFunction('81')">tamanin da daya</li>
+                    <li class="ber" id="number" onclick="numFunction('82')">tamanin da biyu</li>
+                    <li class="ber" id="number" onclick="numFunction('83')">tamanin da uku</li>
+                    <li class="ber" id="number" onclick="numFunction('84')">tamanin da hudu</li>
+                    <li class="ber" id="number" onclick="numFunction('85')">tamanin da biyar</li>
+                    <li class="ber" id="number" onclick="numFunction('86')">tamanin da shida</li>
+                    <li class="ber" id="number" onclick="numFunction('87')">tamanin da bakwai</li>
+                    <li class="ber" id="number" onclick="numFunction('88')">tamanin da takwas</li>
+                    <li class="ber" id="number" onclick="numFunction('89')">tamanin da tara</li>
+                    <li class="ber" id="number" onclick="numFunction('90')">casa'in</li>
+                    <li class="ber" id="number" onclick="numFunction('91')">casa'in da daya</li>
+                    <li class="ber" id="number" onclick="numFunction('92')">casa'in da biyu</li>
+                    <li class="ber" id="number" onclick="numFunction('93')">casa'in da uku</li>
+                    <li class="ber" id="number" onclick="numFunction('94')">casa'in da hudu</li>
+                    <li class="ber" id="number" onclick="numFunction('95')">casa'in da biyar</li>
+                    <li class="ber" id="number" onclick="numFunction('96')">casa'in da shida</li>
+                    <li class="ber" id="number" onclick="numFunction('97')">casa'in da bakwai</li>
+                    <li class="ber" id="number" onclick="numFunction('98')">casa'in da takwas</li>
+                    <li class="ber" id="number" onclick="numFunction('99')">casa'in da tara</li>
+                    <li class="ber" id="number" onclick="numFunction('100')">dari</li>
+                    <li class="ber" id="number" onclick="numFunction('200')">dari biyu</li>
+                    <li class="ber" id="number" onclick="numFunction('300')">dari uku</li>
+                    <li class="ber" id="number" onclick="numFunction('400')">dari hudu</li>
+                    <li class="ber" id="number" onclick="numFunction('500')">dari biyar</li>
+                    <li class="ber" id="number" onclick="numFunction('600')">dari shida</li>
+                    <li class="ber" id="number" onclick="numFunction('700')">dari bakwai</li>
+                    <li class="ber" id="number" onclick="numFunction('800')">dari takwas</li>
+                    <li class="ber" id="number" onclick="numFunction('900')">dari tara</li>
+                    <li class="ber" id="number" onclick="numFunction('1,000')">dubu</li>
+                    <li class="ber" id="number" onclick="numFunction('1,000,000')">milliyan</li>
+                    <li class="ber" id="number" onclick="numFunction('1,000,000,000')">billiyan</li>
+                    <li class="ber" id="number" onclick="numFunction('1,000,000,000,000')">tiriliyan</li>
+                </ul>
+            </div>
+        </div> 
+        
+        <script src="script.js"></script>
+    </body>
+</html>
